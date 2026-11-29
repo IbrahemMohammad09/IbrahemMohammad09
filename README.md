@@ -49,7 +49,7 @@ A modern landing page for a digital systems and software brand, featuring an ani
 
 **Frontend:** React.js · JavaScript (ES6+) · React Router · HTML5 · CSS3 · Vite · Tailwind CSS · Bootstrap · Material UI · Framer Motion · Redux Toolkit  
 **Backend:** Node.js · Express.js · MongoDB . REST APIs 
-**Additional:**  MySQL · Figma (UI/UX) · GitHub Actions
+**Additional:** MySQL · Figma (UI/UX) · GitHub Actions
 
 ## Education
 
