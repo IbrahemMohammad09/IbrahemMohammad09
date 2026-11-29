@@ -1,67 +1,100 @@
 # Ibrahem Mohammad
 
-**Web Developer | Frontend, Backend & Full Stack**
+**IT Software Developer | Full-Stack Web Developer**
 
-## What I Build
+Based in Baunatal, Germany
 
-I build responsive, user-focused web applications with React.js and JavaScript. I have completed my backend learning in Node.js, Express.js, and MongoDB.
+## About Me
+
+I am an IT Software Developer specializing in modern web application development, with a focus on frontend development using React.js and backend development using Node.js, Express.js, and MongoDB.
+
+I enjoy building responsive, scalable, and user-focused applications while continuously expanding my full-stack development skills.
 
 ## Professional Experience
 
-**Web Development Lead — Spark Engineering Company**  
-*March 2023 – Present · Full-time · Remote*
+**Web Development Team Lead — Spark Engineering Company**  
+*March 2025 – Present · Full-time · Remote*
 
-- Lead and mentor a five-member web development team.
-- Coordinate tasks and deadlines while maintaining code quality and performance.
-- Contribute to projects including Star of Elegance, MEI Rent a Car, and SEA Detailing.
+- Lead and coordinate a three-member web development team.
+- Analyze technical requirements and participate in refinement sessions.
+- Mentor junior developers and conduct code reviews and pull request reviews.
+- Coordinate tasks, priorities, and deadlines using Scrum and Agile methodologies.
+
+**Junior Frontend Developer — Spark Engineering Company**  
+*March 2023 – February 2025 · Full-time · Remote*
+
+- Developed modern and responsive web applications using React.js and JavaScript (ES6+).
+- Built user interfaces using React Router, Vite, Tailwind CSS, Framer Motion, and Redux Toolkit.
+- Integrated REST APIs, implemented new features, and resolved application issues.
 
 ## Featured Projects
 
 ### Star of Elegance — Furniture & Interior Design
 
-A frontend experience for a furniture and interior design studio, with service and project pages, customer inquiry and order forms, and an admin dashboard for managing content and orders. Includes protected routes and Redux-based authentication state.
+Frontend web application for an interior design studio, featuring service and project pages, customer inquiry and order forms, and an admin dashboard for content and order management.
 
-**Stack:** React 18 · React Router · Redux Toolkit · Axios · Tailwind CSS · Framer Motion · Swiper  
-[Repository](https://github.com/IbrahemMohammad09/star_of_elegance) · [Live demo](https://ibrahemmohammad09.github.io/star_of_elegance/)
+**Stack:** React 18 · React Router · Redux Toolkit · Axios · Tailwind CSS · Framer Motion · Swiper
 
-### Car Rental Demo — Arabic & English
+[Repository](https://github.com/IbrahemMohammad09/star_of_elegance) · [Live Demo](https://ibrahemmohammad09.github.io/star_of_elegance/)
 
-A bilingual car rental application with vehicle search, custom booking flows, and a demo dashboard for managing vehicles, brands, and reservations. The demo uses browser localStorage for data persistence.
+### Car Rental Web Application — Arabic & English
 
-**Stack:** React 18 · React Router · Vite · Bootstrap · Material UI · Tailwind CSS · i18next · Framer Motion  
-[Repository](https://github.com/IbrahemMohammad09/Car) · [Live demo](https://ibrahemmohammad09.github.io/Car/)
+Bilingual car rental application featuring vehicle search, booking workflows, and an admin dashboard for managing vehicles, brands, and reservations. Uses localStorage for browser-based data persistence.
+
+**Stack:** React 18 · React Router · Vite · Bootstrap · Material UI · Tailwind CSS · i18next · Framer Motion
+
+[Repository](https://github.com/IbrahemMohammad09/Car) · [Live Demo](https://ibrahemmohammad09.github.io/Car/)
 
 ### SEA Detailing — Services & Booking
 
-A responsive service website for car and furniture cleaning, with service showcases, a portfolio gallery, and an interactive booking flow.
+Responsive service website for car and furniture cleaning, featuring service showcases, a portfolio gallery, and an interactive booking flow.
 
-**Stack:** React · Vite · Tailwind CSS · Framer Motion · Swiper · Redux Toolkit · Firebase  
-[Repository](https://github.com/IbrahemMohammad09/SEA_Detailing) · [Live demo](https://ibrahemmohammad09.github.io/SEA_Detailing)
+**Stack:** React · Vite · Tailwind CSS · Framer Motion · Swiper · Redux Toolkit · Firebase
+
+[Repository](https://github.com/IbrahemMohammad09/SEA_Detailing) · [Live Demo](https://ibrahemmohammad09.github.io/SEA_Detailing)
 
 ### NEXORA — In Development
 
-A modern landing page for a digital systems and software brand, featuring an animated particle background and interactive solutions sections.
+Modern landing page for a digital systems and software brand, featuring animated particle backgrounds and interactive solutions sections.
 
-**Stack:** React · Vite · Tailwind CSS · OGL · tsParticles · Lucide React  
+**Stack:** React · Vite · Tailwind CSS · OGL · tsParticles · Lucide React
+
 [Repository](https://github.com/IbrahemMohammad09/NEXORA) · [Preview](https://ibrahemmohammad09.github.io/NEXORA/)
 
 ## Tech Stack
 
-**Frontend:** React.js · JavaScript (ES6+) · React Router · HTML5 · CSS3 · Vite · Tailwind CSS · Bootstrap · Material UI · Framer Motion · Redux Toolkit  
-**Backend:** Node.js · Express.js · MongoDB . REST APIs 
-**Additional:** MySQL · Figma (UI/UX) · GitHub Actions
+**Frontend:**  
+React.js · JavaScript (ES6+) · React Router · HTML5 · CSS3 · Vite · Tailwind CSS · Bootstrap · Material UI · Framer Motion · Redux Toolkit
+
+**Backend & APIs:**  
+Node.js · Express.js · REST APIs
+
+**Databases:**  
+MongoDB · MySQL
+
+**Tools & DevOps:**  
+Git · GitHub · GitHub Actions · GitHub Desktop · Figma (UI/UX)
 
 ## Education
 
-**Bachelor's Degree in Information Engineering**  
-Software Engineering and Systems Analysis — Tishreen University · Final average: 70%
+**Higher Education Degree — Bachelor Level (ZAB Assessment)**  
+Tishrin University (now University of Latakia) · Syria
+
+Specialization: Software Engineering and Information Systems  
+Study Period: 2016 – 2022  
+GPA: 3.8
+
+*ZAB assessment confirms equivalence to a German higher education degree at Bachelor level.*
 
 ## Languages
 
-German (B1) · English (B2)
+- German — B1
+- English — B2
 
-## Connect
+## Connect With Me
 
-Based in Baunatal, Germany  
-[Email](mailto:ibrahem.a.mohamad@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ibrahem-mohamad/) · [Portfolio](https://ibrahemmohammad09.github.io/MyPortfolio/) · [GitHub](https://github.com/IbrahemMohammad09)
-
+- **Location:** Baunatal, Germany
+- **Email:** [ibrahem.a.mohamad@gmail.com](mailto:ibrahem.a.mohamad@gmail.com)
+- **LinkedIn:** [linkedin.com/in/ibrahem-mohamad](https://linkedin.com/in/ibrahem-mohamad)
+- **Portfolio:** [My Portfolio](https://ibrahemmohammad09.github.io/MyPortfolio)
+- **GitHub:** [IbrahemMohammad09](https://github.com/IbrahemMohammad09)
