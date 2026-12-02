@@ -29,6 +29,22 @@ I enjoy building responsive, scalable, and user-focused applications while conti
 
 ## Featured Projects
 
+### NEXORA — In Development
+
+Modern landing page for a digital systems and software brand, featuring animated particle backgrounds and interactive solutions sections.
+
+**Stack:** React · Vite · Tailwind CSS · OGL · tsParticles · Lucide React
+
+[Repository](https://github.com/IbrahemMohammad09/NEXORA) · [Preview](https://ibrahemmohammad09.github.io/NEXORA/)
+
+### SEA Detailing — Services & Booking
+
+Responsive service website for car and furniture cleaning, featuring service showcases, a portfolio gallery, and an interactive booking flow.
+
+**Stack:** React · Vite · Tailwind CSS · Framer Motion · Swiper · Redux Toolkit · Firebase
+
+[Repository](https://github.com/IbrahemMohammad09/SEA_Detailing) · [Live Demo](https://ibrahemmohammad09.github.io/SEA_Detailing)
+
 ### Star of Elegance — Furniture & Interior Design
 
 Frontend web application for an interior design studio, featuring service and project pages, customer inquiry and order forms, and an admin dashboard for content and order management.
@@ -45,21 +61,9 @@ Bilingual car rental application featuring vehicle search, booking workflows, an
 
 [Repository](https://github.com/IbrahemMohammad09/Car) · [Live Demo](https://ibrahemmohammad09.github.io/Car/)
 
-### SEA Detailing — Services & Booking
 
-Responsive service website for car and furniture cleaning, featuring service showcases, a portfolio gallery, and an interactive booking flow.
 
-**Stack:** React · Vite · Tailwind CSS · Framer Motion · Swiper · Redux Toolkit · Firebase
 
-[Repository](https://github.com/IbrahemMohammad09/SEA_Detailing) · [Live Demo](https://ibrahemmohammad09.github.io/SEA_Detailing)
-
-### NEXORA — In Development
-
-Modern landing page for a digital systems and software brand, featuring animated particle backgrounds and interactive solutions sections.
-
-**Stack:** React · Vite · Tailwind CSS · OGL · tsParticles · Lucide React
-
-[Repository](https://github.com/IbrahemMohammad09/NEXORA) · [Preview](https://ibrahemmohammad09.github.io/NEXORA/)
 
 ## Tech Stack
 
