@@ -79,6 +79,8 @@ MongoDB · MySQL
 **Tools & DevOps:**  
 Git · GitHub · GitHub Actions · GitHub Desktop · Figma (UI/UX)
 
+**KI-Tools:**  
+Claude AI (Claude Code) · KI-gestützte Entwicklung · Code-Optimierung und Refactoring 
 ## Education
 
 **Higher Education Degree — Bachelor Level (ZAB Assessment)**  
